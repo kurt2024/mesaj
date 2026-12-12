@@ -1,0 +1,24 @@
+{
+  "appId": "com.kurt27.anlik_sohbet_pro_v_8vxwte5",
+  "appName": "Anlık Sohbet Pro v2.6",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "buildOptions": {
+      "keystorePath": "",
+      "keystoreAlias": ""
+    }
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#06b6d4",
+      "sound": ""
+    }
+  }
+}
